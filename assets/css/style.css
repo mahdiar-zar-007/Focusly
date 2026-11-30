@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+a{
+    text-decoration: none;
+}
+body{
+    background-color: var(--color-background);
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav{
+    padding-right: 1rem;
+    padding-left: 1rem;
+    width: 90%;
+    margin: 0 auto;
+    border-radius: 15px;
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 8px 30px rgba(52, 39, 79, 0.17);
+
+}
+
+.nav_logo{
+    display: flex;
+    align-items: center;
+}
+
+.nav_logo_img{
+    width: 4rem;
+    height: 4rem;
+    cursor: pointer;
+    fill: red;
+}
+
+.nav_logo_name{
+    font-family: "jakarta bold";
+    font-weight: 600;
+    font-size: 18px;
+    color: var(--color-text);
+}
+
+.nav_setting{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.nav_setting_img{
+    width: 1.5rem;
+    height: 1.5rem;
+    cursor: pointer;
+    transition: all 250ms ease-in-out;
+}
+.nav_setting_link{
+    color: var(--color-text);
+    cursor: pointer;
+    font-family: "jakarta medium";
+    transition: all 250ms ease-in-out;
+}
+.nav_setting_link:hover{
+    transform: translateY(-3px);
+    color: var(--color-primary);
+}
+.nav_setting_link:active{
+    transform: translateY(0);
+    fill: var(--color-text);
+}

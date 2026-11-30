@@ -1,0 +1,35 @@
+:root,
+[data-theme="lavender"] {
+    --color-primary: #9275E8;
+    --color-background: #F0EBFF;
+    --color-text: #34274F;
+}
+
+[data-theme="sage"] {
+    --color-primary: #729D80;
+    --color-background: #EAF3EC;
+}
+
+[data-theme="peach"] {
+    --color-primary: #E99B75;
+    --color-background: #FFF0E6;
+}
+
+[data-theme="sky"] {
+    --color-primary: #6999D5;
+    --color-background: #EAF3FF;
+}
+
+[data-theme="rose"] {
+    --color-primary: #D987A5;
+    --color-background: #FBEAF0;
+}
+
+/* Typography Colors */
+:root {
+    --color-text-primary: #34274F;
+    --color-text-secondary: #83749F;
+    --color-text-muted: #A69BBE;
+    --color-text-inverse: #FFFFFF;
+    --color-text-disabled: #C5BED3;
+}

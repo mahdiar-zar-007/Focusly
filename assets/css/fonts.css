@@ -1,0 +1,16 @@
+@font-face {
+    font-family: "jakarta light";
+    src: url("../fonts/PlusJakartaSans-Light.ttf") format("truetype");
+}
+@font-face {
+    font-family: "jakarta bold";
+    src: url("../fonts/PlusJakartaSans-Bold.ttf") format("truetype");
+}
+@font-face {
+    font-family: "jakarta Medium";
+    src: url("../fonts/PlusJakartaSans-Medium.ttf") format("truetype");
+}
+@font-face {
+    font-family: "jakarta Regular";
+    src: url("../fonts/PlusJakartaSans-Regular.ttf") format("truetype");
+}
