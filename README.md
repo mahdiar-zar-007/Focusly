@@ -22,51 +22,15 @@ Responsives Design: Optimiert für Desktop, Tablet und Smartphone.
 
 Glassmorphism-Design: Eine moderne Benutzeroberfläche mit transparenten Elementen und sanften Farbverläufen.
 
-🛠️ Verwendete Technologien
+🛠️ Verwendete Technologien:
 
 HTML5
 
 CSS3
 
-Vanilla JavaScript
+JavaScript
 
 Local Storage API
-
-Theme
-
-Hintergrundfarbe
-
-Primärfarbe
-
-Lavender
-
-#F0EBFF
-
-#9275E8
-
-Sage
-
-#EAF3EC
-
-#729D80
-
-Peach
-
-#FFF0E6
-
-#E99B75
-
-Sky
-
-#EAF3FF
-
-#6999D5
-
-Rose
-
-#FBEAF0
-
-#D987A5
 
 🗺️ Zukünftige Verbesserungen
 
@@ -119,44 +83,6 @@ CSS3
 JavaScript
 
 Local Storage API
-
-🎨 Color Themes
-
-Theme
-
-Background
-
-Primary
-
-Lavender
-
-#F0EBFF
-
-#9275E8
-
-Sage
-
-#EAF3EC
-
-#729D80
-
-Peach
-
-#FFF0E6
-
-#E99B75
-
-Sky
-
-#EAF3FF
-
-#6999D5
-
-Rose
-
-#FBEAF0
-
-#D987A5
 
 🗺️ Future Improvements
 
