@@ -33,3 +33,19 @@
     --color-text-inverse: #FFFFFF;
     --color-text-disabled: #C5BED3;
 }
+
+:root {
+    /* Label Modal */
+    --modal-bg: #FFFFFF;
+    --modal-text: #29243A;
+    --modal-secondary: #928CA3;
+    --modal-border: #EDEAF4;
+
+    /* Label Colors */
+    --label-purple: #A78BFA;
+    --label-red: #F87171;
+    --label-yellow: #FBBF24;
+    --label-green: #34D399;
+    --label-blue: #60A5FA;
+    --label-pink: #F472B6;
+}
