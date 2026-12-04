@@ -1,13 +1,15 @@
-const colorOptions = document.querySelectorAll(".label_modal_color");
+const icons = document.querySelectorAll(".icon_option");
 
-colorOptions.forEach(color => {
-    color.addEventListener("click", () => {
+icons.forEach(function(icon) {
 
-        colorOptions.forEach(option => {
-            option.classList.remove("active");
+    icon.addEventListener("click", function() {
+
+        icons.forEach(function(item) {
+            item.classList.remove("active");
         });
 
-        color.classList.add("active");
+        icon.classList.add("active");
 
     });
+
 });

@@ -1,13 +1,6 @@
-@media (max-width: 700px) {
-    .nav_setting_link{
-        display: none;
-    }
-    .nav_setting_img:hover{
-        transform: translateY(-3px);
-        fill: var(--color-primary);
-    }
-    .nav_setting_img:active{
-        transform: translateY(0);
-        fill: var(--color-text);
+@media (max-width: 480px) {
+    .modal_overlay{
+        padding: 20px;
     }
 }
+/*  */
